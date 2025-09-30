@@ -1,12 +1,16 @@
 <resources>
     <string name="app_name">AndroidLabs</string>
-    <string name="label_text">Hello World!</string>
-    <string name="button_text">I’m a button!</string>
-    <string name="switch_text">Toggle</string>
-    <string name="checkbox_text">Accept</string>
-    <string name="edittext_hint">Type here...</string>
 
-    <!-- Missing strings added -->
-    <string name="switch_on">On</string>
-    <string name="switch_off">Off</string>
+    <string name="label_textview">Hello, edit text below:</string>
+    <string name="edittext_hint">Type something here...</string>
+    <string name="button_text">Submit</string>
+    <string name="checkbox_text">Accept terms</string>
+    <string name="switch_text">Enable feature</string>
+    <string name="flag_clicked">Flag Clicked</string>
+
+    <string name="checkbox_checked">Checkbox is checked</string>
+    <string name="checkbox_unchecked">Checkbox is unchecked</string>
+    <string name="switch_on">Switch is ON</string>
+    <string name="switch_off">Switch is OFF</string>
+    <string name="toast_message">Text updated!</string>
 </resources>
