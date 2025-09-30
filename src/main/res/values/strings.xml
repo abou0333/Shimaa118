@@ -1,6 +1,12 @@
 <resources>
     <string name="app_name">AndroidLabs</string>
-    <string name="hello_world">Hello World</string>
-    <!-- Use backslash to escape apostrophe -->
-    <string name="button_text">I\'m a button!</string>
+    <string name="label_text">Hello World!</string>
+    <string name="button_text">I’m a button!</string>
+    <string name="switch_text">Toggle</string>
+    <string name="checkbox_text">Accept</string>
+    <string name="edittext_hint">Type here...</string>
+
+    <!-- Missing strings added -->
+    <string name="switch_on">On</string>
+    <string name="switch_off">Off</string>
 </resources>
