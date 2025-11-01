@@ -1,16 +1,3 @@
 <resources>
-    <string name="app_name">AndroidLabs</string>
-
-    <string name="label_textview">Hello, edit text below:</string>
-    <string name="edittext_hint">Type something here...</string>
-    <string name="button_text">Submit</string>
-    <string name="checkbox_text">Accept terms</string>
-    <string name="switch_text">Enable feature</string>
-    <string name="flag_clicked">Flag Clicked</string>
-
-    <string name="checkbox_checked">Checkbox is checked</string>
-    <string name="checkbox_unchecked">Checkbox is unchecked</string>
-    <string name="switch_on">Switch is ON</string>
-    <string name="switch_off">Switch is OFF</string>
-    <string name="toast_message">Text updated!</string>
+    <string name="app_name">Android Labs - Cat TV</string>
 </resources>

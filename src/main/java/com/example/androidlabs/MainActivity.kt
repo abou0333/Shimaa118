@@ -1,66 +1,34 @@
-package com.example.androidlabs   // keep your actual package name
+package com.example.androidlabs
 
 import android.os.Bundle
-import android.widget.TextView
-import android.widget.EditText
+import android.view.View
 import android.widget.Button
-import android.widget.CheckBox
-import android.widget.ImageButton
-import android.widget.Switch
-import android.widget.Toast
+import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 
-class MainActivity : AppCompatActivity() {
-
+class NameActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        // Pick ONE layout at a time (Linear, Grid, or Constraint)
-        setContentView(R.layout.activity_main_constraint)
+        setContentView(R.layout.activity_name)
 
-        // Link UI elements with their IDs from XML
-        val textView: TextView = findViewById(R.id.textView)
-        val editText: EditText = findViewById(R.id.edittext)
-        val button: Button = findViewById(R.id.button)
-        val checkBox: CheckBox = findViewById(R.id.checkbox)
-        val flagButton: ImageButton = findViewById(R.id.flagButton)
-        val switch1: Switch = findViewById(R.id.switch1)
+        val textWelcome = findViewById<TextView>(R.id.textWelcome)
+        val buttonThankYou = findViewById<Button>(R.id.buttonThankYou)
+        val buttonDontCall = findViewById<Button>(R.id.buttonDontCall)
 
-        // Button → update TextView and show Toast
-        button.setOnClickListener {
-            val newText = editText.text.toString()
-            textView.text = newText
-            Toast.makeText(
-                this,
-                getString(R.string.toast_message),
-                Toast.LENGTH_SHORT
-            ).show()
+        val name = intent.getStringExtra(MainActivity.EXTRA_NAME)
+        if (name != null && !name.isEmpty()) {
+            textWelcome.text = getString(R.string.welcome_name, name)
+        } else {
+            textWelcome.setText(R.string.welcome_plain)
         }
 
-        // Checkbox → toggle TextView text
-        checkBox.setOnCheckedChangeListener { _, isChecked ->
-            if (isChecked) {
-                textView.text = getString(R.string.checkbox_checked)
-            } else {
-                textView.text = getString(R.string.checkbox_unchecked)
-            }
+        buttonDontCall.setOnClickListener { v: View? ->
+            setResult(0)
+            finish()
         }
-
-        // Switch → change TextView text
-        switch1.setOnCheckedChangeListener { _, isChecked ->
-            if (isChecked) {
-                textView.text = getString(R.string.switch_on)
-            } else {
-                textView.text = getString(R.string.switch_off)
-            }
-        }
-
-        // Flag button → show a short Toast
-        flagButton.setOnClickListener {
-            Toast.makeText(
-                this,
-                getString(R.string.flag_clicked),
-                Toast.LENGTH_SHORT
-            ).show()
+        buttonThankYou.setOnClickListener { v: View? ->
+            setResult(1)
+            finish()
         }
     }
 }

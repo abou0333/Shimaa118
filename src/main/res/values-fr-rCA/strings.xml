@@ -1,12 +1,4 @@
 <resources>
-    <string name="app_name">AndroidLabs</string>
-    <string name="label_text">Bonjour le monde!</string>
-    <string name="button_text">Je suis un bouton!</string>
-    <string name="switch_text">Basculer</string>
-    <string name="checkbox_text">Accepter</string>
-    <string name="edittext_hint">Écrivez ici...</string>
-
-    <!-- Missing strings added -->
-    <string name="switch_on">Allumé</string>
-    <string name="switch_off">Éteint</string>
+    <string name="app_name">Android Labs - Cat TV</string>
 </resources>
+
