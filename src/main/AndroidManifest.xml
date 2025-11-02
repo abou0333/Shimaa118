@@ -2,12 +2,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.example.androidlabs">
 
-    <!-- Permission to download cat images -->
     <uses-permission android:name="android.permission.INTERNET" />
-
-    <!-- Required features for Android TV -->
-    <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
-    <uses-feature android:name="android.software.leanback" android:required="true" />
 
     <application
         android:allowBackup="true"
@@ -15,22 +10,19 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.AndroidLabs">
 
-        <!-- MAIN TV launcher activity -->
+        <!-- List + (maybe) fragment container -->
         <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity>
 
-        <!-- Optional: Other non-launcher activities -->
-        <!--
+        <!-- Hosts DetailsFragment full screen on phones -->
         <activity
-            android:name=".NameActivity"
-            android:exported="false" />
-        -->
-
+            android:name=".EmptyActivity"
+            android:exported="false"/>
     </application>
 </manifest>
