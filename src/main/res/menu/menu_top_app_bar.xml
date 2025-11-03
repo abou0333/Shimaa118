@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_item1"
+        android:title="Choice 1"
+        android:icon="@drawable/ic_choice1"
+        app:showAsAction="always"
+        android:orderInCategory="1"/>
+
+    <item
+        android:id="@+id/action_item2"
+        android:title="Choice 2"
+        android:icon="@drawable/ic_choice2"
+        app:showAsAction="always"
+        android:orderInCategory="2"/>
+
+    <!-- يظهر كنص في الـoverflow -->
+    <item
+        android:id="@+id/action_overflow_text"
+        android:title="More Option"
+        app:showAsAction="never"/>
+</menu>

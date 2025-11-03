@@ -1,3 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.AndroidLabs" parent="Theme.MaterialComponents.DayNight.DarkActionBar"/>
+    <!-- App theme: Material 3 with NO action bar (so we can use our own Toolbar). -->
+    <style name="Theme.AndroidLabs" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Optional: keep as-is or add colors if your template used them -->
+        <!-- <item name="colorPrimary">@color/purple_500</item> -->
+    </style>
+
+    <!-- If your project also has a night theme file (values-night/themes.xml),
+         keep it; you don't need to duplicate it here. -->
 </resources>
